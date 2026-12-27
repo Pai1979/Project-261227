@@ -1,14 +1,9 @@
 {
  "payload": {
   "v": 1,
-  "seq": 1,
-  "issued": "2026-12-27T12:48:09Z",
-  "pcs": [
-   {
-    "pc": "d75f251c54a3ad6fa6491d841b2d30d5",
-    "exp": null
-   }
-  ]
+  "seq": 2,
+  "issued": "2026-12-27T13:39:21Z",
+  "pcs": []
  },
- "sig": "W9cQ0ohpfQkmhFbrw6xyoo1hzccmZe8r28qDz8JBJhYcsk3jIm/EwID3f11xc8E1/JwZg74N/C2yoPzvPezdBQ=="
+ "sig": "eLmiucipH0cQ2XKuyi5xmfQNCpJcP4taCHJywFJ49/cvS3ixRt+SIkS4pZ1WKKkJ/1ex99z2XJNCcjMSkZl+Ag=="
 }
